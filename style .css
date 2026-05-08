@@ -1,0 +1,68 @@
+.initial section1 h1{
+    color: darkred;
+    text-align: center;
+    }
+
+h2{
+    color: brown;
+}
+.navbar{
+    display:flex;
+    justify-content: flex-end;
+    background-color: black;
+    gap: 20px;
+    padding: 30px;
+}
+li{
+    list-style-type: none ;
+}
+.about {
+    h1{
+        color: brown;
+    }
+    color: black;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px;
+}
+.projects {
+    h1{
+        color: brown;
+    }
+    color: black;
+    text-align: center;    
+}
+.contact{
+    h1{
+        color: brown;
+    }
+    color: black;
+    text-align: center;   
+}
+.skills{
+    h1{
+        color: brown;
+    }
+    color: black;
+    text-align: center;   
+}    
+.image{
+     text-align: center;   
+  margin-top: 50px;
+}
+img{
+    
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+img {
+  display: block;
+  margin: 0 auto;   
+}
+body{
+    background-color: bisque;
+}
